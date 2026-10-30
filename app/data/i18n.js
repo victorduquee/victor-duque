@@ -29,7 +29,7 @@ export const translations = {
     },
     info: {
       headline: 'Diseñador gráfico y creativo visual con base en Barcelona',
-      bio1: 'Soy Víctor Duque, diseñador gráfico afincado en Barcelona, especializado en branding, programación creativa e ilustración. Me apasiona el mundo visual y la tipografía, con un interés particular en su aplicación dentro de la música y la industria audiovisual. Disfruto explorando nuevas herramientas y encontrando formas de integrarlas en mi proceso creativo.',
+      bio1: 'Soy Víctor Duque, diseñador gráfico afincado en Barcelona, especializado en branding e ilustración. Me apasiona el mundo visual y la tipografía, con un interés particular en su aplicación dentro de la música y la industria audiovisual. Disfruto explorando nuevas herramientas y encontrando formas de integrarlas en mi proceso creativo.',
       bio2: 'He colaborado con estudios, marcas y músicos que buscan comunicar con coherencia y carácter. Cada proyecto es una oportunidad de construir un lenguaje propio.',
       sections: {
         bio: 'Bio',
@@ -82,7 +82,7 @@ export const translations = {
     },
     info: {
       headline: 'Graphic designer and visual creative based in Barcelona',
-      bio1: 'I\'m Víctor Duque, a graphic designer based in Barcelona, specialised in branding, creative coding and illustration. I\'m passionate about the visual world and typography, with a particular interest in their application within music and the audiovisual industry. I enjoy exploring new tools and finding ways to integrate them into my creative process.',
+      bio1: 'I\'m Víctor Duque, a graphic designer based in Barcelona, specialised in branding and illustration. I\'m passionate about the visual world and typography, with a particular interest in their application within music and the audiovisual industry. I enjoy exploring new tools and finding ways to integrate them into my creative process.',
       bio2: 'I\'ve collaborated with studios, brands and musicians looking to communicate with consistency and character. Every project is an opportunity to build a language of its own.',
       sections: {
         bio: 'Bio',
