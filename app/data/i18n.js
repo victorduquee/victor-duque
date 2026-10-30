@@ -44,6 +44,7 @@ export const translations = {
         'Motion graphics',
         'Ilustración',
         'Experiencias digitales',
+        'Packaging',
         'Dirección de arte',
       ],
       tools: [
@@ -97,6 +98,7 @@ export const translations = {
         'Motion graphics',
         'Illustration',
         'Digital experiences',
+        'Packaging',
         'Art direction',
       ],
       tools: [
