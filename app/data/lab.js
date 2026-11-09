@@ -93,6 +93,12 @@ export const labItems = [
     title: 'Mala Cabrona',
     src: '/lab/mala cabrona.jpg',
   },
+  {
+    id: 'aw-07',
+    category: 'artwork',
+    title: 'Time to rest',
+    src: '/lab/poster.jpg',
+  },
 
 
   // ── HERRAMIENTAS ─────────────────────────────────────────────────
