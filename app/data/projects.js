@@ -1,5 +1,30 @@
 export const projects = [
     {
+        slug: 'profuturo',
+        year: '2026',
+        team: 'Prodigioso Volcán',
+        title: 'Fundación Profuturo',
+        tags: ['Identidad visual'],
+        description: 'Acompañamos a ProFuturo en la evolución de su identidad visual. Un trabajo para preservar la esencia de la marca y dotarla de mayor flexibilidad y versatilidad ante un contexto global marcado por la aceleración tecnológica y la inteligencia artificial.',
+        descriptionEn: 'We supported ProFuturo in the evolution of its visual identity. The project aimed to preserve the essence of the brand while giving it greater flexibility and versatility in a global context shaped by accelerating technology and artificial intelligence.',
+        cover: '/thumbnails/profuturo.png',
+        images: [
+            { src: '/projects/profuturo/01.mp4', size: 'full', type: 'video' },
+            { src: '/projects/profuturo/02.mp4', size: 'full', type: 'video' },
+            { src: '/projects/profuturo/03.mp4', size: 'full', type: 'video' },
+            { src: '/projects/profuturo/05.mp4', size: 'full', type: 'video' },
+            { src: '/projects/profuturo/06.mp4', size: 'full', type: 'video' },
+            { src: '/projects/profuturo/07.mp4', size: 'full', type: 'video' },
+            { src: '/projects/profuturo/08.mp4', size: 'full', type: 'video' },
+            { src: '/projects/profuturo/09.mp4', size: 'full', type: 'video' },
+            { src: '/projects/profuturo/10.jpg', size: 'full', type: 'image', alt: 'ProFuturo - Imagen 1' },
+            { src: '/projects/profuturo/11.jpg', size: 'full', type: 'image', alt: 'ProFuturo - Imagen 2' },
+            { src: '/projects/profuturo/12.jpg', size: 'full', type: 'image', alt: 'ProFuturo - Imagen 3' },
+            { src: '/projects/profuturo/13.mp4', size: 'full', type: 'video' },
+            { src: '/projects/profuturo/14.jpg', size: 'full', type: 'image', alt: 'ProFuturo - Imagen 4' },
+        ]
+    },
+    {
         slug: 'itj',
         year: '2024',
         team: 'Prodigioso Volcán',
