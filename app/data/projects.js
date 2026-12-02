@@ -16,7 +16,6 @@ export const projects = [
             { src: '/projects/profuturo/06.mp4', size: 'full', type: 'video' },
             { src: '/projects/profuturo/07.mp4', size: 'full', type: 'video' },
             { src: '/projects/profuturo/08.mp4', size: 'full', type: 'video' },
-            { src: '/projects/profuturo/09.mp4', size: 'full', type: 'video' },
             { src: '/projects/profuturo/10.jpg', size: 'full', type: 'image', alt: 'ProFuturo - Imagen 1' },
             { src: '/projects/profuturo/11.jpg', size: 'full', type: 'image', alt: 'ProFuturo - Imagen 2' },
             { src: '/projects/profuturo/12.jpg', size: 'full', type: 'image', alt: 'ProFuturo - Imagen 3' },
