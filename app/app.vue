@@ -18,9 +18,9 @@
         <div class="contact-corner__wrap">
           <Transition name="contact-links">
             <div v-if="contactOpen" class="contact-corner__links">
-              <a href="https://www.behance.net/victorduquegarcia" target="_blank" rel="noopener" class="header-nav__item">Behance</a>
               <a href="mailto:victorduquedesign@gmail.com" class="header-nav__item">Email</a>
               <a href="https://www.instagram.com/victorduque.ai/" target="_blank" rel="noopener" class="header-nav__item">Instagram</a>
+              <a href="https://www.linkedin.com/in/victorduquegarcia/" target="_blank" rel="noopener" class="header-nav__item">LinkedIn</a>
             </div>
           </Transition>
           <button class="header-nav__item contact-corner__btn" :class="{ 'is-open': contactOpen }" @click="contactOpen = !contactOpen">
